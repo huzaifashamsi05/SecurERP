@@ -1,6 +1,16 @@
 # Security Guard ERP
 
-A comprehensive full-stack Security Guard Enterprise Resource Planning system for managing operations, HR, finance, and asset tracking.
+A comprehensive full-stack Security Guard Enterprise Resource Planning system for managing operations, HR, finance, and asset tracking, with role-based access across 8 distinct roles.
+
+![React](https://img.shields.io/badge/React_19-000000?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=3178C6)
+![Express](https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Drizzle](https://img.shields.io/badge/Drizzle_ORM-000000?style=flat-square&logo=drizzle&logoColor=C5F74F)
+![Vite](https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=646CFF)
+[![Live Demo](https://img.shields.io/badge/API_Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://secur-erp-api-server.vercel.app)
+
+**Live API:** https://secur-erp-api-server.vercel.app
 
 ## Tech Stack
 
@@ -214,3 +224,6 @@ NODE_ENV=production
 ## License
 
 MIT
+
+---
+More of my work: [github.com/huzaifashamsi05](https://github.com/huzaifashamsi05) · [Portfolio](https://portfolio-showcase-api-server-gilt.vercel.app)
